@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!--
+  Same capabilities as the original rPlayFling app.
+  Device/TestFlight signing only accepts these once Apple has granted them to team
+  NR2N74D46N and the App Store profile has been regenerated to include them.
+-->
+<plist version="1.0">
+<dict>
+	<key>com.apple.developer.carplay-driving-task</key>
+	<true/>
+	<key>com.apple.developer.carplay-video</key>
+	<true/>
+	<key>com.apple.developer.networking.multicast</key>
+	<true/>
+</dict>
+</plist>

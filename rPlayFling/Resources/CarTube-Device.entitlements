@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!--
+  Entitlements for iPhone / TestFlight builds. Only list keys that the App Store
+  profile (CarTube_Lite2) actually contains, or Xcode Archive fails.
+  When Apple's grant is added to the profile, add here:
+    com.apple.developer.carplay-driving-task   (CarPlay Driving Task - approved)
+    com.apple.developer.networking.multicast   (after the multicast request is approved)
+  The Simulator uses CarTube.entitlements, which has all keys of the original app.
+-->
+<plist version="1.0">
+<dict/>
+</plist>

@@ -1,0 +1,831 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		AA0001 /* rPlayFlingApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0101 /* rPlayFlingApp.swift */; };
+		AA0002 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0102 /* AppDelegate.swift */; };
+		AA0003 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0103 /* SceneDelegate.swift */; };
+		AA0004 /* CarPlaySceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0104 /* CarPlaySceneDelegate.swift */; };
+		AA0005 /* ExternalDisplaySceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0105 /* ExternalDisplaySceneDelegate.swift */; };
+		AA0010 /* CarPlayController.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0110 /* CarPlayController.swift */; };
+		AA0011 /* CarWebViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0111 /* CarWebViewController.swift */; };
+		AA0012 /* CarScrollBar.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0112 /* CarScrollBar.swift */; };
+		AA0013 /* CarKeyboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0113 /* CarKeyboardView.swift */; };
+		AA0014 /* CarVideoBarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0114 /* CarVideoBarView.swift */; };
+		AA0020 /* BrowserTabManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0120 /* BrowserTabManager.swift */; };
+		AA0021 /* TabWebViewCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0121 /* TabWebViewCoordinator.swift */; };
+		AA0022 /* WeakScriptHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0122 /* WeakScriptHandler.swift */; };
+		AA0023 /* BrowserTopBarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0123 /* BrowserTopBarView.swift */; };
+		AA0024 /* BrowserBottomToolbarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0124 /* BrowserBottomToolbarView.swift */; };
+		AA0025 /* BrowserStartPageView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0125 /* BrowserStartPageView.swift */; };
+		AA0030 /* CastReceiverService.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0130 /* CastReceiverService.swift */; };
+		AA0031 /* AirPlayManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0131 /* AirPlayManager.swift */; };
+		AA0032 /* DLNAManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0132 /* DLNAManager.swift */; };
+		AA0040 /* TSHLSRemuxer.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0140 /* TSHLSRemuxer.swift */; };
+		AA0041 /* AdaptiveDASHSource.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0141 /* AdaptiveDASHSource.swift */; };
+		AA0042 /* NowPlayingManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0142 /* NowPlayingManager.swift */; };
+		AA0043 /* PlayerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0143 /* PlayerView.swift */; };
+		AA0044 /* HeadlessPlaybackController.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0144 /* HeadlessPlaybackController.swift */; };
+		AA0050 /* DownloadManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0150 /* DownloadManager.swift */; };
+		AA0051 /* DownloadsListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0151 /* DownloadsListView.swift */; };
+		AA0060 /* FavoritesStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0160 /* FavoritesStore.swift */; };
+		AA0061 /* FavoritesPageView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0161 /* FavoritesPageView.swift */; };
+		AA0070 /* ChannelStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0170 /* ChannelStore.swift */; };
+		AA0071 /* PlaylistDashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0171 /* PlaylistDashboardView.swift */; };
+		AA0080 /* LocalPhotosView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0180 /* LocalPhotosView.swift */; };
+		AA0081 /* SlideshowSettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0181 /* SlideshowSettingsView.swift */; };
+		AA0090 /* ParkingStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0190 /* ParkingStore.swift */; };
+		AA0091 /* DashboardPageView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0191 /* DashboardPageView.swift */; };
+		AA0092 /* HelpView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0192 /* HelpView.swift */; };
+		AA0093 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0193 /* ContentView.swift */; };
+		AA0094 /* MirrorDisplayView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0194 /* MirrorDisplayView.swift */; };
+		AA0095 /* AppLogger.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0195 /* AppLogger.swift */; };
+		AA0096 /* LogFile.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0196 /* LogFile.swift */; };
+		AA0097 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = AA0197 /* Assets.xcassets */; };
+		CC7701 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = CC7702 /* PrivacyInfo.xcprivacy */; };
+		AA00A0 /* DrivingDetector.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA01A0 /* DrivingDetector.swift */; };
+		AA00A1 /* CarTubeLicense.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA01A1 /* CarTubeLicense.swift */; };
+		AA00A2 /* CarTubeLoginView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA01A2 /* CarTubeLoginView.swift */; };
+		AA0200 /* SampleHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0300 /* SampleHandler.swift */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
+		AA0201 /* BroadcastExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = AA0301 /* BroadcastExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		AA0210 /* CarPlay.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = AA0310 /* CarPlay.framework */; };
+		AA0211 /* AVFoundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = AA0311 /* AVFoundation.framework */; };
+		AA0212 /* AVKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = AA0312 /* AVKit.framework */; };
+		AA0213 /* WebKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = AA0313 /* WebKit.framework */; };
+		AA0214 /* CoreLocation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = AA0314 /* CoreLocation.framework */; };
+		AA0215 /* MapKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = AA0315 /* MapKit.framework */; };
+		AA0216 /* Photos.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = AA0316 /* Photos.framework */; };
+		AA0217 /* MediaPlayer.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = AA0317 /* MediaPlayer.framework */; };
+		AA0218 /* Network.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = AA0318 /* Network.framework */; };
+		AA0220 /* ReplayKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = AA0320 /* ReplayKit.framework */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		AA0400 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = AAAAAA00 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = AABB0001;
+			remoteInfo = BroadcastExtension;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		AA0500 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		AA0101 /* rPlayFlingApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = rPlayFlingApp.swift; sourceTree = "<group>"; };
+		AA0102 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		AA0103 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		AA0104 /* CarPlaySceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CarPlaySceneDelegate.swift; sourceTree = "<group>"; };
+		AA0105 /* ExternalDisplaySceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExternalDisplaySceneDelegate.swift; sourceTree = "<group>"; };
+		AA0110 /* CarPlayController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CarPlayController.swift; sourceTree = "<group>"; };
+		AA0111 /* CarWebViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CarWebViewController.swift; sourceTree = "<group>"; };
+		AA0112 /* CarScrollBar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CarScrollBar.swift; sourceTree = "<group>"; };
+		AA0113 /* CarKeyboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CarKeyboardView.swift; sourceTree = "<group>"; };
+		AA0114 /* CarVideoBarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CarVideoBarView.swift; sourceTree = "<group>"; };
+		AA0120 /* BrowserTabManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BrowserTabManager.swift; sourceTree = "<group>"; };
+		AA0121 /* TabWebViewCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TabWebViewCoordinator.swift; sourceTree = "<group>"; };
+		AA0122 /* WeakScriptHandler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeakScriptHandler.swift; sourceTree = "<group>"; };
+		AA0123 /* BrowserTopBarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BrowserTopBarView.swift; sourceTree = "<group>"; };
+		AA0124 /* BrowserBottomToolbarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BrowserBottomToolbarView.swift; sourceTree = "<group>"; };
+		AA0125 /* BrowserStartPageView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BrowserStartPageView.swift; sourceTree = "<group>"; };
+		AA0130 /* CastReceiverService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CastReceiverService.swift; sourceTree = "<group>"; };
+		AA0131 /* AirPlayManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AirPlayManager.swift; sourceTree = "<group>"; };
+		AA0132 /* DLNAManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DLNAManager.swift; sourceTree = "<group>"; };
+		AA0140 /* TSHLSRemuxer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TSHLSRemuxer.swift; sourceTree = "<group>"; };
+		AA0141 /* AdaptiveDASHSource.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdaptiveDASHSource.swift; sourceTree = "<group>"; };
+		AA0142 /* NowPlayingManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NowPlayingManager.swift; sourceTree = "<group>"; };
+		AA0143 /* PlayerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlayerView.swift; sourceTree = "<group>"; };
+		AA0144 /* HeadlessPlaybackController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HeadlessPlaybackController.swift; sourceTree = "<group>"; };
+		AA0150 /* DownloadManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DownloadManager.swift; sourceTree = "<group>"; };
+		AA0151 /* DownloadsListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DownloadsListView.swift; sourceTree = "<group>"; };
+		AA0160 /* FavoritesStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FavoritesStore.swift; sourceTree = "<group>"; };
+		AA0161 /* FavoritesPageView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FavoritesPageView.swift; sourceTree = "<group>"; };
+		AA0170 /* ChannelStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChannelStore.swift; sourceTree = "<group>"; };
+		AA0171 /* PlaylistDashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlaylistDashboardView.swift; sourceTree = "<group>"; };
+		AA0180 /* LocalPhotosView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocalPhotosView.swift; sourceTree = "<group>"; };
+		AA0181 /* SlideshowSettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SlideshowSettingsView.swift; sourceTree = "<group>"; };
+		AA0190 /* ParkingStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ParkingStore.swift; sourceTree = "<group>"; };
+		AA0191 /* DashboardPageView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardPageView.swift; sourceTree = "<group>"; };
+		AA0192 /* HelpView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HelpView.swift; sourceTree = "<group>"; };
+		AA0193 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		AA0194 /* MirrorDisplayView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MirrorDisplayView.swift; sourceTree = "<group>"; };
+		AA0195 /* AppLogger.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppLogger.swift; sourceTree = "<group>"; };
+		AA0196 /* LogFile.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LogFile.swift; sourceTree = "<group>"; };
+		AA0197 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		CC7702 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		AA0198 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		AA01A0 /* DrivingDetector.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DrivingDetector.swift; sourceTree = "<group>"; };
+		AA01A1 /* CarTubeLicense.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CarTubeLicense.swift; sourceTree = "<group>"; };
+		AA01A2 /* CarTubeLoginView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CarTubeLoginView.swift; sourceTree = "<group>"; };
+		AA0300 /* SampleHandler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SampleHandler.swift; sourceTree = "<group>"; };
+		AA0301 /* BroadcastExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = BroadcastExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		AA0302 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		AA0310 /* CarPlay.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CarPlay.framework; path = System/Library/Frameworks/CarPlay.framework; sourceTree = SDKROOT; };
+		AA0311 /* AVFoundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AVFoundation.framework; path = System/Library/Frameworks/AVFoundation.framework; sourceTree = SDKROOT; };
+		AA0312 /* AVKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AVKit.framework; path = System/Library/Frameworks/AVKit.framework; sourceTree = SDKROOT; };
+		AA0313 /* WebKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WebKit.framework; path = System/Library/Frameworks/WebKit.framework; sourceTree = SDKROOT; };
+		AA0314 /* CoreLocation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreLocation.framework; path = System/Library/Frameworks/CoreLocation.framework; sourceTree = SDKROOT; };
+		AA0315 /* MapKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = MapKit.framework; path = System/Library/Frameworks/MapKit.framework; sourceTree = SDKROOT; };
+		AA0316 /* Photos.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Photos.framework; path = System/Library/Frameworks/Photos.framework; sourceTree = SDKROOT; };
+		AA0317 /* MediaPlayer.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = MediaPlayer.framework; path = System/Library/Frameworks/MediaPlayer.framework; sourceTree = SDKROOT; };
+		AA0318 /* Network.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Network.framework; path = System/Library/Frameworks/Network.framework; sourceTree = SDKROOT; };
+		AA0319 /* ReplayKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = ReplayKit.framework; path = System/Library/Frameworks/ReplayKit.framework; sourceTree = SDKROOT; };
+		AA0320 /* ReplayKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = ReplayKit.framework; path = System/Library/Frameworks/ReplayKit.framework; sourceTree = SDKROOT; };
+		AABB0002 /* CarTube.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = CarTube.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		AABB0010 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA0210 /* CarPlay.framework in Frameworks */,
+				AA0211 /* AVFoundation.framework in Frameworks */,
+				AA0212 /* AVKit.framework in Frameworks */,
+				AA0213 /* WebKit.framework in Frameworks */,
+				AA0214 /* CoreLocation.framework in Frameworks */,
+				AA0215 /* MapKit.framework in Frameworks */,
+				AA0216 /* Photos.framework in Frameworks */,
+				AA0217 /* MediaPlayer.framework in Frameworks */,
+				AA0218 /* Network.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AABB0011 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA0220 /* ReplayKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		7180E81F30CAE66A004233D8 /* Recovered References */ = {
+			isa = PBXGroup;
+			children = (
+				AA0320 /* ReplayKit.framework */,
+			);
+			name = "Recovered References";
+			sourceTree = "<group>";
+		};
+		AAAAAA01 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				AABB0002 /* CarTube.app */,
+				AA0301 /* BroadcastExtension.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		AAAAAA02 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				AA0310 /* CarPlay.framework */,
+				AA0311 /* AVFoundation.framework */,
+				AA0312 /* AVKit.framework */,
+				AA0313 /* WebKit.framework */,
+				AA0314 /* CoreLocation.framework */,
+				AA0315 /* MapKit.framework */,
+				AA0316 /* Photos.framework */,
+				AA0317 /* MediaPlayer.framework */,
+				AA0318 /* Network.framework */,
+				AA0319 /* ReplayKit.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		AAAAAA03 /* rPlayFling */ = {
+			isa = PBXGroup;
+			children = (
+				AAAAAA04 /* App */,
+				AAAAAA05 /* CarPlay */,
+				AAAAAA06 /* Browser */,
+				AAAAAA07 /* Cast */,
+				AAAAAA08 /* Media */,
+				AAAAAA09 /* Downloads */,
+				AAAAAA0A /* Bookmarks */,
+				AAAAAA0B /* Channels */,
+				AAAAAA0C /* Photos */,
+				AAAAAA0D /* Location */,
+				AAAAAA13 /* License */,
+				AAAAAA0E /* Settings */,
+				AAAAAA0F /* UI */,
+				AAAAAA10 /* Logging */,
+				AAAAAA11 /* Resources */,
+			);
+			path = rPlayFling;
+			sourceTree = "<group>";
+		};
+		AAAAAA04 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				AA0101 /* rPlayFlingApp.swift */,
+				AA0102 /* AppDelegate.swift */,
+				AA0103 /* SceneDelegate.swift */,
+				AA0104 /* CarPlaySceneDelegate.swift */,
+				AA0105 /* ExternalDisplaySceneDelegate.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		AAAAAA05 /* CarPlay */ = {
+			isa = PBXGroup;
+			children = (
+				AA0110 /* CarPlayController.swift */,
+				AA0111 /* CarWebViewController.swift */,
+				AA0112 /* CarScrollBar.swift */,
+				AA0113 /* CarKeyboardView.swift */,
+				AA0114 /* CarVideoBarView.swift */,
+			);
+			path = CarPlay;
+			sourceTree = "<group>";
+		};
+		AAAAAA06 /* Browser */ = {
+			isa = PBXGroup;
+			children = (
+				AA0120 /* BrowserTabManager.swift */,
+				AA0121 /* TabWebViewCoordinator.swift */,
+				AA0122 /* WeakScriptHandler.swift */,
+				AA0123 /* BrowserTopBarView.swift */,
+				AA0124 /* BrowserBottomToolbarView.swift */,
+				AA0125 /* BrowserStartPageView.swift */,
+			);
+			path = Browser;
+			sourceTree = "<group>";
+		};
+		AAAAAA07 /* Cast */ = {
+			isa = PBXGroup;
+			children = (
+				AA0130 /* CastReceiverService.swift */,
+				AA0131 /* AirPlayManager.swift */,
+				AA0132 /* DLNAManager.swift */,
+			);
+			path = Cast;
+			sourceTree = "<group>";
+		};
+		AAAAAA08 /* Media */ = {
+			isa = PBXGroup;
+			children = (
+				AA0140 /* TSHLSRemuxer.swift */,
+				AA0141 /* AdaptiveDASHSource.swift */,
+				AA0142 /* NowPlayingManager.swift */,
+				AA0143 /* PlayerView.swift */,
+				AA0144 /* HeadlessPlaybackController.swift */,
+			);
+			path = Media;
+			sourceTree = "<group>";
+		};
+		AAAAAA09 /* Downloads */ = {
+			isa = PBXGroup;
+			children = (
+				AA0150 /* DownloadManager.swift */,
+				AA0151 /* DownloadsListView.swift */,
+			);
+			path = Downloads;
+			sourceTree = "<group>";
+		};
+		AAAAAA0A /* Bookmarks */ = {
+			isa = PBXGroup;
+			children = (
+				AA0160 /* FavoritesStore.swift */,
+				AA0161 /* FavoritesPageView.swift */,
+			);
+			path = Bookmarks;
+			sourceTree = "<group>";
+		};
+		AAAAAA0B /* Channels */ = {
+			isa = PBXGroup;
+			children = (
+				AA0170 /* ChannelStore.swift */,
+				AA0171 /* PlaylistDashboardView.swift */,
+			);
+			path = Channels;
+			sourceTree = "<group>";
+		};
+		AAAAAA0C /* Photos */ = {
+			isa = PBXGroup;
+			children = (
+				AA0180 /* LocalPhotosView.swift */,
+				AA0181 /* SlideshowSettingsView.swift */,
+			);
+			path = Photos;
+			sourceTree = "<group>";
+		};
+		AAAAAA0D /* Location */ = {
+			isa = PBXGroup;
+			children = (
+				AA0190 /* ParkingStore.swift */,
+				AA01A0 /* DrivingDetector.swift */,
+			);
+			path = Location;
+			sourceTree = "<group>";
+		};
+		AAAAAA0E /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				AA0191 /* DashboardPageView.swift */,
+				AA0192 /* HelpView.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		AAAAAA0F /* UI */ = {
+			isa = PBXGroup;
+			children = (
+				AA0193 /* ContentView.swift */,
+				AA0194 /* MirrorDisplayView.swift */,
+			);
+			path = UI;
+			sourceTree = "<group>";
+		};
+		AAAAAA10 /* Logging */ = {
+			isa = PBXGroup;
+			children = (
+				AA0195 /* AppLogger.swift */,
+				AA0196 /* LogFile.swift */,
+			);
+			path = Logging;
+			sourceTree = "<group>";
+		};
+		AAAAAA11 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				AA0197 /* Assets.xcassets */,
+				CC7702 /* PrivacyInfo.xcprivacy */,
+				AA0198 /* Info.plist */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		AAAAAA12 /* BroadcastExtension */ = {
+			isa = PBXGroup;
+			children = (
+				AA0300 /* SampleHandler.swift */,
+				AA0302 /* Info.plist */,
+			);
+			path = BroadcastExtension;
+			sourceTree = "<group>";
+		};
+		AAAAAA13 /* License */ = {
+			isa = PBXGroup;
+			children = (
+				AA01A1 /* CarTubeLicense.swift */,
+				AA01A2 /* CarTubeLoginView.swift */,
+			);
+			path = License;
+			sourceTree = "<group>";
+		};
+		AAAAAA20 = {
+			isa = PBXGroup;
+			children = (
+				AAAAAA03 /* rPlayFling */,
+				AAAAAA12 /* BroadcastExtension */,
+				AAAAAA02 /* Frameworks */,
+				AAAAAA01 /* Products */,
+				7180E81F30CAE66A004233D8 /* Recovered References */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		AABB0000 /* rPlayFling */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AABB0020 /* Build configuration list for PBXNativeTarget "rPlayFling" */;
+			buildPhases = (
+				AABB0030 /* Sources */,
+				AABB0010 /* Frameworks */,
+				AABB0040 /* Resources */,
+				AA0500 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = rPlayFling;
+			productName = rPlayFling;
+			productReference = AABB0002 /* CarTube.app */;
+			productType = "com.apple.product-type.application";
+		};
+		AABB0001 /* BroadcastExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AABB0021 /* Build configuration list for PBXNativeTarget "BroadcastExtension" */;
+			buildPhases = (
+				AABB0031 /* Sources */,
+				AABB0011 /* Frameworks */,
+				AABB0041 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = BroadcastExtension;
+			productName = BroadcastExtension;
+			productReference = AA0301 /* BroadcastExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		AAAAAA00 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 2720;
+				TargetAttributes = {
+					AABB0000 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+					AABB0001 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+				};
+			};
+			buildConfigurationList = AABB0022 /* Build configuration list for PBXProject "rPlayFling" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+				"zh-Hans",
+			);
+			mainGroup = AAAAAA20;
+			productRefGroup = AAAAAA01 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				AABB0000 /* rPlayFling */,
+				AABB0001 /* BroadcastExtension */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		AABB0040 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA0097 /* Assets.xcassets in Resources */,
+				CC7701 /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AABB0041 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		AABB0030 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA0001 /* rPlayFlingApp.swift in Sources */,
+				AA0002 /* AppDelegate.swift in Sources */,
+				AA0003 /* SceneDelegate.swift in Sources */,
+				AA0004 /* CarPlaySceneDelegate.swift in Sources */,
+				AA0005 /* ExternalDisplaySceneDelegate.swift in Sources */,
+				AA0010 /* CarPlayController.swift in Sources */,
+				AA0011 /* CarWebViewController.swift in Sources */,
+				AA0012 /* CarScrollBar.swift in Sources */,
+				AA0013 /* CarKeyboardView.swift in Sources */,
+				AA0014 /* CarVideoBarView.swift in Sources */,
+				AA0020 /* BrowserTabManager.swift in Sources */,
+				AA0021 /* TabWebViewCoordinator.swift in Sources */,
+				AA0022 /* WeakScriptHandler.swift in Sources */,
+				AA0023 /* BrowserTopBarView.swift in Sources */,
+				AA0024 /* BrowserBottomToolbarView.swift in Sources */,
+				AA0025 /* BrowserStartPageView.swift in Sources */,
+				AA0030 /* CastReceiverService.swift in Sources */,
+				AA0031 /* AirPlayManager.swift in Sources */,
+				AA0032 /* DLNAManager.swift in Sources */,
+				AA0040 /* TSHLSRemuxer.swift in Sources */,
+				AA0041 /* AdaptiveDASHSource.swift in Sources */,
+				AA0042 /* NowPlayingManager.swift in Sources */,
+				AA0043 /* PlayerView.swift in Sources */,
+				AA0044 /* HeadlessPlaybackController.swift in Sources */,
+				AA0050 /* DownloadManager.swift in Sources */,
+				AA0051 /* DownloadsListView.swift in Sources */,
+				AA0060 /* FavoritesStore.swift in Sources */,
+				AA0061 /* FavoritesPageView.swift in Sources */,
+				AA0070 /* ChannelStore.swift in Sources */,
+				AA0071 /* PlaylistDashboardView.swift in Sources */,
+				AA0080 /* LocalPhotosView.swift in Sources */,
+				AA0081 /* SlideshowSettingsView.swift in Sources */,
+				AA0090 /* ParkingStore.swift in Sources */,
+				AA00A0 /* DrivingDetector.swift in Sources */,
+				AA00A1 /* CarTubeLicense.swift in Sources */,
+				AA00A2 /* CarTubeLoginView.swift in Sources */,
+				AA0091 /* DashboardPageView.swift in Sources */,
+				AA0092 /* HelpView.swift in Sources */,
+				AA0093 /* ContentView.swift in Sources */,
+				AA0094 /* MirrorDisplayView.swift in Sources */,
+				AA0095 /* AppLogger.swift in Sources */,
+				AA0096 /* LogFile.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AABB0031 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA0200 /* SampleHandler.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		AABB0050 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = AABB0001 /* BroadcastExtension */;
+			targetProxy = AA0400 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		AABB0060 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				CODE_SIGN_ENTITLEMENTS = rPlayFling/Resources/CarTube.entitlements;
+				"CODE_SIGN_ENTITLEMENTS[sdk=iphoneos*]" = "rPlayFling/Resources/CarTube-Device.entitlements";
+				INFOPLIST_FILE = rPlayFling/Resources/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 2.4;
+				PRODUCT_BUNDLE_IDENTIFIER = com.cartube.vmlite;
+				PRODUCT_NAME = CarTube;
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		AABB0061 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "Apple Distribution";
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = NR2N74D46N;
+				GENERATE_INFOPLIST_FILE = NO;
+				CODE_SIGN_ENTITLEMENTS = rPlayFling/Resources/CarTube.entitlements;
+				"CODE_SIGN_ENTITLEMENTS[sdk=iphoneos*]" = "rPlayFling/Resources/CarTube-Device.entitlements";
+				INFOPLIST_FILE = rPlayFling/Resources/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 2.4;
+				PRODUCT_BUNDLE_IDENTIFIER = com.cartube.vmlite;
+				PRODUCT_NAME = CarTube;
+				PROVISIONING_PROFILE_SPECIFIER = CarTube_Lite3;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		AABB0062 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = NR2N74D46N;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = BroadcastExtension/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = "$(RECOMMENDED_IPHONEOS_DEPLOYMENT_TARGET)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 2.4;
+				PRODUCT_BUNDLE_IDENTIFIER = com.cartube.vmlite.BroadcastExtension;
+				PRODUCT_NAME = BroadcastExtension;
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		AABB0063 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = NR2N74D46N;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = BroadcastExtension/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = "$(RECOMMENDED_IPHONEOS_DEPLOYMENT_TARGET)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 2.4;
+				PRODUCT_BUNDLE_IDENTIFIER = com.cartube.vmlite.BroadcastExtension;
+				PRODUCT_NAME = BroadcastExtension;
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		AABB0064 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_CYCLE = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		AABB0065 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_CYCLE = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		AABB0020 /* Build configuration list for PBXNativeTarget "rPlayFling" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AABB0060 /* Debug */,
+				AABB0061 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		AABB0021 /* Build configuration list for PBXNativeTarget "BroadcastExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AABB0062 /* Debug */,
+				AABB0063 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		AABB0022 /* Build configuration list for PBXProject "rPlayFling" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AABB0064 /* Debug */,
+				AABB0065 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = AAAAAA00 /* Project object */;
+}
